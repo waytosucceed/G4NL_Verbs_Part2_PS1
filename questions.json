@@ -1,0 +1,194 @@
+{
+  "heading": "Verbs (part 2)",
+  "topics": [
+    {
+      "heading": "Verbs (part 2)",
+      "questions": [
+  {
+    "questionNo": 1,
+    "question": "What is the helping verb in:<br> \"We are going to the park\"?",
+    "options": [{ "text": "going" }, { "text": "are" }, { "text": "to" }],
+    "answer": 1
+  },
+  {
+    "questionNo": 2,
+    "question": "Choose the helping verb: <br>\"He has eaten his breakfast\"",
+    "options": [{ "text": "eaten" }, { "text": "his" }, { "text": "has" }],
+    "answer": 2
+  },
+  {
+    "questionNo": 3,
+    "question": "Which sentence has a helping verb?",
+    "options": [
+      { "text": "They play soccer" },
+      { "text": "They are playing soccer" },
+      { "text": "They played soccer" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 4,
+    "question": "Find the missing helping verb:<br> \"She ___ reading a book\"",
+    "options": [{ "text": "is" }, { "text": "be" }, { "text": "was" }],
+    "answer": 0
+  },
+  {
+    "questionNo": 5,
+    "question": "Which is a modal verb in:<br> \"You should try again\"?",
+    "options": [{ "text": "you" }, { "text": "should" }, { "text": "try" }],
+    "answer": 1
+  },
+  {
+    "questionNo": 6,
+    "question": "Choose the correct modal:<br> \"We ___ win the game if we try\"",
+    "options": [{ "text": "can" }, { "text": "are" }, { "text": "was" }],
+    "answer": 0
+  },
+  {
+    "questionNo": 7,
+    "question": "Which sentence uses a modal correctly?",
+    "options": [
+      { "text": "She might to come" },
+      { "text": "She might comes" },
+      { "text": "She might come" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 8,
+    "question": "Which pair shows helping + main verb?",
+    "options": [
+      { "text": "was running" },
+      { "text": "quickly ate" },
+      { "text": "happy children" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 9,
+    "question": "Which is not a modal verb?",
+    "options": [{ "text": "will" }, { "text": "have" }, { "text": "must" }],
+    "answer": 1
+  },
+  {
+    "questionNo": 10,
+    "question": "Complete:<br> \"___ I help you?\"",
+    "options": [{ "text": "May" }, { "text": "Am" }, { "text": "Was" }],
+    "answer": 0
+  },
+  {
+    "questionNo": 11,
+    "question": "Choose the helping verb in this sentence:<br> Riya is eating her lunch quietly.",
+    "options": [{ "text": "eating" }, { "text": "is" }, { "text": "lunch" }],
+    "answer": 1
+  },
+  {
+    "questionNo": 12,
+    "question": "Which sentence uses a helping verb correctly?",
+    "options": [
+      { "text": "They been running in the park." },
+      { "text": "She are jumping on the bed." },
+      { "text": "We are watching a movie." }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 13,
+    "question": "Choose the sentence that uses a modal verb:",
+    "options": [
+      { "text": "I can ride a bicycle." },
+      { "text": "She rides her bike every day." },
+      { "text": "They play in the yard." }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 14,
+    "question": "What is the helping verb in this sentence?<br> They have finished their homework.",
+    "options": [{ "text": "finished" }, { "text": "homework" }, { "text": "have" }],
+    "answer": 2
+  },
+  {
+    "questionNo": 15,
+    "question": "Choose the sentence that shows possibility using a modal verb:",
+    "options": [
+      { "text": "He must his homework." },
+      { "text": "She might come to the party." },
+      { "text": "They eats cake." }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 16,
+    "question": "Select the helping verb in this sentence:<br> We are going to the zoo today.",
+    "options": [{ "text": "zoo" }, { "text": "going" }, { "text": "are" }],
+    "answer": 2
+  },
+  {
+    "questionNo": 17,
+    "question": "Which sentence uses the modal verb \"should\" correctly?",
+    "options": [
+      { "text": "You should eat your vegetables." },
+      { "text": "She shoulds go now." },
+      { "text": "Should you coming?" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 18,
+    "question": "What is the modal verb in this sentence?<br> He must wear his seatbelt in the car.",
+    "options": [{ "text": "must" }, { "text": "wear" }, { "text": "seatbelt" }],
+    "answer": 0
+  },
+  {
+    "questionNo": 19,
+    "question": "Choose the correct sentence using a helping verb:",
+    "options": [
+      { "text": "She going to the library." },
+      { "text": "They is played football." },
+      { "text": "I am reading a book." }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 20,
+    "question": "Which word is the helping verb in this sentence?<br> We were walking home after school.",
+    "options": [{ "text": "walking" }, { "text": "were" }, { "text": "school" }],
+    "answer": 1
+  },
+  {
+    "questionNo": 21,
+    "question": "What does the word exhaled mean?",
+    "options": [
+      { "text": "To breathe out slowly" },
+      { "text": "To run quickly" },
+      { "text": "To speak loudly" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 22,
+    "question": "Choose the sentence that correctly uses unannounced.",
+    "options": [
+      { "text": "She cooked unannounced dinner." },
+      { "text": "He arrived unannounced and surprised everyone." },
+      { "text": "The cat slept unannounced on the sofa." }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 23,
+    "question": "What does aroma mean?",
+    "options": [
+      { "text": "A loud noise" },
+      { "text": "A pleasant smell" },
+      { "text": "A bright colour" }
+    ],
+    "answer": 1
+  }
+]
+
+
+    }
+  ]
+}
